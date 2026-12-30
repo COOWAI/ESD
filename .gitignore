@@ -1,0 +1,16 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local preview / temporary files
+*.log
+*.tmp
+*.bak
+__pycache__/
+node_modules/
