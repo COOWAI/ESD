@@ -4,7 +4,8 @@
 
 **Richer spatial, temporal, and behavioral supervision from the same driving logs — within a compact 64-token online BEV-to-trajectory planner.**
 
-<!-- Keep teaser.webp as the top figure; badges link directly to live PDF and GitHub Pages -->
+<!-- Keep teaser.webp as the top figure; badges link directly to arXiv, local PDF, and GitHub Pages -->
+[![arXiv](https://img.shields.io/badge/arXiv-2612.48132-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2612.48132)
 [![Paper](https://img.shields.io/badge/Paper-PDF-0c2927?style=for-the-badge)](paper.pdf)
 [![Project Page](https://img.shields.io/badge/Project_Page-GitHub_Pages-0e766e?style=for-the-badge)](https://coowai.github.io/ESD/)
 [![Driving Demos](https://img.shields.io/badge/Demos-On--Vehicle_Clips-0c2927?style=for-the-badge)](#closed-loop-on-vehicle-demos)
@@ -163,7 +164,7 @@ Single-sample semantic-BEV planner invocation on one NVIDIA A100-SXM4-80GB (FP32
 
 ## Paper
 
-The full 19-page technical report is available directly in this repository: **[`paper.pdf`](paper.pdf)** (*ESD Project, Model Innovation Team, COOWA Tech Co., Ltd.*).
+The full 19-page technical report (*ESD Project, Model Innovation Team, COOWA Tech Co., Ltd.*) is available on **[arXiv:2612.48132](https://arxiv.org/abs/2612.48132)** and directly in this repository as **[`paper.pdf`](paper.pdf)**.
 
 ---
 
@@ -195,6 +196,7 @@ This repository contains the **public project page, technical report PDF, demons
 
 The interactive project page is configured for direct GitHub Pages publishing from `main` / `/ (root)` (`.nojekyll` included):
 
+- **arXiv**: [https://arxiv.org/abs/2612.48132](https://arxiv.org/abs/2612.48132)
 - **Project Page**: [https://coowai.github.io/ESD/](https://coowai.github.io/ESD/)
 - **Repository**: [https://github.com/COOWAI/ESD](https://github.com/COOWAI/ESD)
 
@@ -216,10 +218,12 @@ If you find ESD useful in your research, please cite:
 
 ```bibtex
 @article{esd2026,
-  title   = {ESD: Beyond Data and Model Scaling for Embodied Self-Driving},
-  author  = {{ESD Project, Model Innovation Team}},
-  journal = {COOWA Tech Technical Report},
-  year    = {2026},
-  url     = {https://github.com/COOWAI/ESD}
+  title         = {ESD: Beyond Data and Model Scaling for Embodied Self-Driving},
+  author        = {{ESD Project, Model Innovation Team}},
+  journal       = {arXiv preprint arXiv:2612.48132},
+  year          = {2026},
+  eprint        = {2612.48132},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.48132}
 }
 ```
